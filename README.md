@@ -85,7 +85,6 @@ Download filtered playlist data as a CSV file for further analysis.
 
 
 ## 📁 Project Structure
-
 United-States-Top-50-Playlist-Analysis/
 │
 ├── LICENSE
