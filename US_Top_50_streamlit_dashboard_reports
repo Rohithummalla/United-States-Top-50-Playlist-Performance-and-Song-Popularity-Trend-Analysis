@@ -1,16 +1,6 @@
 {
   "cells": [
     {
-      "cell_type": "markdown",
-      "metadata": {
-        "id": "view-in-github",
-        "colab_type": "text"
-      },
-      "source": [
-        "<a href=\"https://colab.research.google.com/github/Rohithummalla/United-States-Top-50-Playlist-Performance-and-Song-Popularity-Trend-Analysis/blob/main/US_Top_50_streamlit_dashboard_reports\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
-      ]
-    },
-    {
       "cell_type": "code",
       "execution_count": 1,
       "metadata": {
@@ -932,7 +922,9 @@
             "\u001b[90m2026-12-01T08:40:16Z\u001b[0m \u001b[32mINF\u001b[0m precheck \u001b[36mcomponent=\u001b[0m\"TCP Connectivity\" \u001b[36mdetails=\u001b[0m\"HTTP/2 connection successful\" \u001b[36mrun_id=\u001b[0m214e013e-1a48-4efc-8703-51c34d92ca0c \u001b[36mstatus=\u001b[0mpass \u001b[36mtarget=\u001b[0mregion1.v2.argotunnel.com\n",
             "\u001b[90m2026-12-01T08:40:16Z\u001b[0m \u001b[32mINF\u001b[0m precheck \u001b[36mcomponent=\u001b[0m\"TCP Connectivity\" \u001b[36mdetails=\u001b[0m\"HTTP/2 connection successful\" \u001b[36mrun_id=\u001b[0m214e013e-1a48-4efc-8703-51c34d92ca0c \u001b[36mstatus=\u001b[0mpass \u001b[36mtarget=\u001b[0mregion2.v2.argotunnel.com\n",
             "\u001b[90m2026-12-01T08:40:16Z\u001b[0m \u001b[32mINF\u001b[0m precheck \u001b[36mcomponent=\u001b[0m\"Cloudflare API\" \u001b[36mdetails=\u001b[0m\"API is reachable\" \u001b[36mrun_id=\u001b[0m214e013e-1a48-4efc-8703-51c34d92ca0c \u001b[36mstatus=\u001b[0mpass \u001b[36mtarget=\u001b[0mapi.cloudflare.com:443\n",
-            "\u001b[90m2026-12-01T08:40:16Z\u001b[0m \u001b[32mINF\u001b[0m precheck complete \u001b[36mhard_fail=\u001b[0mfalse \u001b[36mrun_id=\u001b[0m214e013e-1a48-4efc-8703-51c34d92ca0c \u001b[36msuggested_protocol=\u001b[0mquic\n"
+            "\u001b[90m2026-12-01T08:40:16Z\u001b[0m \u001b[32mINF\u001b[0m precheck complete \u001b[36mhard_fail=\u001b[0mfalse \u001b[36mrun_id=\u001b[0m214e013e-1a48-4efc-8703-51c34d92ca0c \u001b[36msuggested_protocol=\u001b[0mquic\n",
+            "\u001b[90m2026-12-01T08:49:23Z\u001b[0m \u001b[1m\u001b[31mERR\u001b[0m\u001b[0m  \u001b[31merror=\u001b[0m\u001b[31m\"stream 421 canceled by remote with error code 0\"\u001b[0m \u001b[36mconnIndex=\u001b[0m0 \u001b[36mevent=\u001b[0m1 \u001b[36mingressRule=\u001b[0m0 \u001b[36moriginService=\u001b[0mhttp://127.0.0.1:8501\n",
+            "\u001b[90m2026-12-01T08:49:23Z\u001b[0m \u001b[1m\u001b[31mERR\u001b[0m\u001b[0m Request failed \u001b[31merror=\u001b[0m\u001b[31m\"stream 421 canceled by remote with error code 0\"\u001b[0m \u001b[36mconnIndex=\u001b[0m0 \u001b[36mdest=\u001b[0mhttps://branches-performs-converter-ride.trycloudflare.com/static/js/PlotlyChart.D9Z0_fxz.js \u001b[36mevent=\u001b[0m0 \u001b[36mip=\u001b[0m198.41.192.7 \u001b[36mtype=\u001b[0mhttp\n"
           ]
         }
       ],
@@ -958,8 +950,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyN88ITtmIYFEjCcZCSOrdJB",
-      "include_colab_link": true
+      "authorship_tag": "ABX9TyN88ITtmIYFEjCcZCSOrdJB"
     },
     "kernelspec": {
       "display_name": "Python 3",
